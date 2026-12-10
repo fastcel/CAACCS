@@ -1,0 +1,13 @@
+{
+  "grouped_cv_folds": 5,
+  "independent_scenarios": 30,
+  "scenario_profile_rows": 90,
+  "mae_ms": 0.63,
+  "rmse_ms": 0.82,
+  "selection_accuracy": 0.7667,
+  "mean_selection_regret_ms": 0.131,
+  "model": "RandomForestRegressor",
+  "target": "tls_median_success_ms",
+  "dataset_sha256": "677529f089eedb59f7cc33ff4b4dbd7f52b4eea75d81a4eace99e2f04b4a2d4c",
+  "sklearn_version": "1.8.0"
+}

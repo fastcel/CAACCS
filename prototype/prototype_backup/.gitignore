@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+.env
+# The trained model is reproducible; keep it if you want instant demos.
+# models/*.joblib
